@@ -28,6 +28,7 @@ pub fn create_multisig(
     }
 
     // --- State Write ---
+    multisig.creator = ctx.accounts.creator.key(); // ← ADD THIS LINE
     multisig.owners = owners;
     multisig.threshold = threshold;
     multisig.admin_threshold = admin_threshold.unwrap_or(threshold);

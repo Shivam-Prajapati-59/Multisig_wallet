@@ -216,6 +216,7 @@ pub struct AddOwner<'info> {
     )]
     pub transaction: Account<'info, Transaction>,
 
+    /// CHECK: Validated via multisig.has_one and PDA seeds
     pub creator: UncheckedAccount<'info>,
     
     #[account(mut)]
@@ -250,6 +251,7 @@ pub struct RemoveOwner<'info> {
     )]
     pub transaction: Account<'info, Transaction>,
 
+    /// CHECK: Validated via multisig.has_one and PDA seeds
     pub creator: UncheckedAccount<'info>,
 
     #[account(mut)]
